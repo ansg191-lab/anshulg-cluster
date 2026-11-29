@@ -35,7 +35,7 @@ spec:
                   name: backup
           containers:
             - name: kellnr-backup
-              image: creativeprojects/resticprofile:0.33.1@sha256:b919f7ae7adfa4b0900ac87ab5314fb88229698b0a8d38ebc3882a27ac9e73d1
+              image: creativeprojects/resticprofile:0.35.0@sha256:682ae9765697317e40553ac92c3097160ff4bfa07b77db783a18490223e41722
               imagePullPolicy: IfNotPresent
               command:
                 - resticprofile
