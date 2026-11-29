@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: qbit-manage
-          image: ghcr.io/stuffanthings/qbit_manage:v4.13.0@sha256:ea04167f627e506b3691304f4c639a52c05584cc9aea4af7ec87d4ed1299e7f5
+          image: ghcr.io/stuffanthings/qbit_manage:v5.0.0@sha256:42eb8c7071f753192c7fbc55e398228fc803a25ca70f810d3fae0db3e8896c51
           imagePullPolicy: IfNotPresent
           envFrom:
             - configMapRef:
