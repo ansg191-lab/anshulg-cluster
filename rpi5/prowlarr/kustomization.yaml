@@ -18,7 +18,7 @@ labels:
 images:
   - name: busybox
     newName: linuxserver/prowlarr
-    newTag: 3.0.2-nightly@sha256:9d979276d9d085db0e9cba38d93854b253a84311f62b7915530b906ac6efe9bc
+    newTag: 3.1.0-nightly@sha256:ecd6e60b220ee60a992a20c1b02fe86632753ce5bf9d9e04e21e3e2005648f4a
 
 configMapGenerator:
   - name: domain-config
