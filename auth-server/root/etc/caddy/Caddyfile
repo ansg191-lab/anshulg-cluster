@@ -12,6 +12,9 @@ auth.anshulg.com {
 	encode zstd gzip
 
 	reverse_proxy https://localhost:8443 {
+		# Kanidm sends COOP same-origin, which nulls window.opener in
+		# popup-based OIDC flows (e.g. the Vault UI login).
+		header_down -Cross-Origin-Opener-Policy
 		transport http {
 			tls_trust_pool file /etc/caddy/AnshulGuptaRootCA.crt
 			tls_server_name auth.anshulg.com
