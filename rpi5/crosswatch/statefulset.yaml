@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: crosswatch
-          image: ghcr.io/cenodude/crosswatch:0.8.2@sha256:a1d08cfefb74689d9ed0c200edd080a8a82ee044d2d63bceae6a0e263445dbf6
+          image: ghcr.io/cenodude/crosswatch:0.16.0@sha256:61f9d661d71ca3999c8622ba249310e1895c52b26115c358c6a7e199ca064947
           imagePullPolicy: IfNotPresent
           env:
             - name: TZ
