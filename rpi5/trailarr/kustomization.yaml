@@ -19,7 +19,7 @@ labels:
 images:
   - name: busybox
     newName: nandyalu/trailarr
-    newTag: 0.9.9@sha256:330957e169bd3a00e7abd9867ed1be44e5a595f69eb677eac7f9e5399d68e5a1
+    newTag: 0.14.4@sha256:3bfef92f36778070f8e88e8922198a4114b2a7ecdee255b0f1da05405366f8b6
 
 configMapGenerator:
   - name: domain-config
