@@ -20,7 +20,7 @@ labels:
 images:
   - name: busybox
     newName: n8nio/n8n
-    newTag: 3.1.0@sha256:6e9f220e9cf0d2f17d3c2371c8d8a6fe6720f99b82a9672afb96bf068cfd04a5
+    newTag: 3.5.3@sha256:73d85edc6dac487862229d38374895863f83256059500002ecda47114e498636
 
 configMapGenerator:
   - name: domain-config
