@@ -8,8 +8,17 @@
 # this machine's public IP, then replace ":80" below with your
 # domain name.
 
+{
+    key_type p384
+}
+
 auth.anshulg.com {
 	encode zstd gzip
+
+	tls {
+	    curves x25519mlkem768 secp384r1
+	    protocols tls1.3
+	}
 
 	reverse_proxy https://localhost:8443 {
 		# Kanidm sends COOP same-origin, which nulls window.opener in
@@ -24,6 +33,11 @@ auth.anshulg.com {
 
 anshulg.com {
 	encode zstd gzip
+
+    tls {
+        curves x25519mlkem768 secp384r1 x25519 secp256r1
+        protocols tls1.3
+    }
 
 	reverse_proxy http://localhost:4321 {
 		health_uri /
