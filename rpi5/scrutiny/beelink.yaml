@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: beelink
-          image: ghcr.io/starosdev/scrutiny:1.80.2-collector@sha256:3eb1965de85fe0b3af90ccb90ddb09c188139d1de318126025025da3fe40cfe7
+          image: ghcr.io/starosdev/scrutiny:1.80.5-collector@sha256:5f74687f622ba749b8539606e79bda3926a3d920e931a8274ea1ab2d67fd5547
           imagePullPolicy: IfNotPresent
           securityContext:
             privileged: true
