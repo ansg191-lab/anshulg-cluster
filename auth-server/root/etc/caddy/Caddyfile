@@ -10,6 +10,9 @@
 
 {
     key_type p384
+    cert_issuer acme {
+        profile shortlived
+    }
 }
 
 auth.anshulg.com {
