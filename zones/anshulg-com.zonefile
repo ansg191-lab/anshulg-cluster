@@ -144,6 +144,10 @@ vault.anshulg.com. 60 IN CNAME gvt01-avd.anshulg.com.
 gvt01-avd.anshulg.com. 3600 IN A 8.229.77.145
 gvt01-avd.anshulg.com. 3600 IN AAAA 2600:1900:4040:5169::
 
+;; New Auth Server
+gid01-avd.anshulg.com. 3600 IN A 136.87.201.201
+gid01-avd.anshulg.com. 3600 IN AAAA 2600:1900:4040:5169:0:1::
+
 ;; VPN Server
 vpn.anshulg.com. 60 IN CNAME anshul-vpn.duckdns.org.
 backup.vpn.anshulg.com. 60 IN CNAME gq8ada5.glddns.com.
