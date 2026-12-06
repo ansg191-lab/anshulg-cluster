@@ -1,9 +1,9 @@
 dependencies:
 - name: kellnr
   repository: https://kellnr.github.io/helm
-  version: 6.1.8
+  version: 6.11.0
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
   version: 18.11.6
-digest: sha256:962ae098b2dc0874fc9f0ed12e6e8a6d6a65b0879dfeb0733e301a99899ceb0e
-generated: "2026-09-24T06:52:29.694294998Z"
+digest: sha256:8a1a799d1d7afbfe176faadc90a0e931c70210342d8be0046fcf665a76eced16
+generated: "2026-12-01T00:14:39.766440581Z"
