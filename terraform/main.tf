@@ -31,6 +31,29 @@ module "vault" {
   create_service_account = true
 }
 
+# New auth (KanIDM) server, replacing the openSUSE kanidm-instance in modules/gcp
+module "auth" {
+  source = "./modules/instance"
+
+  role         = "id"
+  index        = 1
+  machine_type = "n4a-standard-1"
+  region       = "us-west1"
+  zone         = "us-west1-c"
+
+  boot_disk_os      = "debian-13-arm64"
+  boot_disk_project = "debian-cloud"
+  boot_disk_size_gb = 20
+  boot_disk_type    = "hyperdisk-balanced"
+
+  # HTTP, HTTPS, LDAPS & HTTP/3
+  allowed_tcp_ports = [80, 443, 636]
+  allowed_udp_ports = [443]
+  ssh_allowed_ips   = ["72.219.136.19/32"]
+
+  create_service_account = true
+}
+
 # Create a KMS key ring
 resource "google_kms_key_ring" "key_ring" {
   name     = "vault-ring"

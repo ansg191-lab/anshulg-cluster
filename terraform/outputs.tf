@@ -31,6 +31,19 @@ output "vault_static_ip" {
   }
 }
 
+output "auth_new_hostname" {
+  description = "The hostname of the new auth server"
+  value       = module.auth.fqdn
+}
+
+output "auth_new_static_ip" {
+  description = "The static IP address of the new auth server"
+  value = {
+    ipv4 = module.auth.ipv4
+    ipv6 = module.auth.ipv6
+  }
+}
+
 output "service_accounts" {
   description = "Service account emails by purpose"
   value       = module.gcp.service_accounts
