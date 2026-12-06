@@ -15,10 +15,7 @@ spec:
             - name: recyclarr
               image: ghcr.io/recyclarr/recyclarr:9.0.0@sha256:4973d11b18b5ef09fb226f4161eecb16434ff7e6b43c56d50fceb52fb22c66c7
               imagePullPolicy: IfNotPresent
-              # v9's image runs a persistent server, and its entrypoint rejects
-              # `sync` as an argument. Run the CLI directly instead: with no
-              # server URL, it starts a temporary server for this one sync and
-              # stops it when the sync ends. Scheduling stays with this CronJob.
+              # Bypass v9's server entrypoint and run a one-shot sync.
               command:
                 - /sbin/tini
                 - --
@@ -26,8 +23,7 @@ spec:
               args:
                 - sync
               env:
-                # The image points the CLI at a server on 127.0.0.1:7982 that
-                # isn't running here; empty means "start a temporary one".
+                # Empty: CLI starts a temporary server for this sync.
                 - name: RECYCLARR_SERVER_URL
                   value: ""
               volumeMounts:
