@@ -84,3 +84,51 @@ resource "vault_jwt_auth_backend_role" "oidc_default" {
   oidc_scopes     = ["groups"]
   bound_audiences = [local.client_id]
 }
+
+# ------------------------------------------------------------------------------
+# GCP AUTH
+# ------------------------------------------------------------------------------
+
+# No credentials are configured: Vault runs on GCE and uses its instance service
+# account. The IAM permissions it needs are granted in the root module.
+resource "vault_gcp_auth_backend" "gcp" {
+  path        = "gcp"
+  description = "GCP IAM & GCE auth backend"
+}
+
+data "google_project" "default" {}
+
+# Auth server (KanIDM) instance, logging in with its GCE identity token
+resource "vault_gcp_auth_backend_role" "auth_server" {
+  backend = vault_gcp_auth_backend.gcp.path
+  role    = "auth-server"
+  type    = "gce"
+
+  bound_projects         = [data.google_project.default.project_id]
+  bound_service_accounts = [var.auth_server_service_account]
+
+  token_policies = [vault_policy.auth_server.name]
+  token_ttl      = 3600
+  token_max_ttl  = 14400
+}
+
+data "vault_policy_document" "auth_server" {
+  rule {
+    path = "${vault_mount.pki_int.path}/issue/${vault_pki_secret_backend_role.auth_server.name}"
+
+    capabilities = ["create", "update"]
+    description  = "Issue certs for the auth server"
+  }
+
+  rule {
+    path = "${vault_mount.pki_int.path}/sign/${vault_pki_secret_backend_role.auth_server.name}"
+
+    capabilities = ["create", "update"]
+    description  = "Sign CSRs for the auth server"
+  }
+}
+
+resource "vault_policy" "auth_server" {
+  name   = "auth-server"
+  policy = data.vault_policy_document.auth_server.hcl
+}

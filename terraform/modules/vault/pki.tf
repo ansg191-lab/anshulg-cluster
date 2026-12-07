@@ -157,8 +157,8 @@ resource "vault_pki_secret_backend_config_issuers" "pki_int" {
 resource "vault_pki_secret_backend_role" "embedded_server" {
   backend = vault_mount.pki_int.path
   name    = "embedded-server"
-  ttl     = "8760h"
-  max_ttl = "8760h"
+  ttl     = "31536000"
+  max_ttl = "31536000"
 
   allow_localhost = false
   allowed_domains = [
@@ -176,6 +176,36 @@ resource "vault_pki_secret_backend_role" "embedded_server" {
   client_flag = false
   key_type    = "ec"
   key_bits    = 256
+
+  key_usage = ["DigitalSignature"]
+
+  country      = ["US"]
+  province     = ["California"]
+  organization = ["Anshul Gupta"]
+}
+
+# Certs for the auth server
+resource "vault_pki_secret_backend_role" "auth_server" {
+  backend = vault_mount.pki_int.path
+  name    = "auth-server"
+  ttl     = "604800"
+  max_ttl = "604800"
+
+  allow_localhost = false
+  allowed_domains = [
+    "auth.anshulg.com",
+    "ldap.auth.anshulg.com",
+  ]
+  allow_bare_domains          = true
+  allow_subdomains            = false
+  allow_glob_domains          = false
+  allow_wildcard_certificates = false
+  allow_ip_sans               = false
+
+  server_flag = true
+  client_flag = false
+  key_type    = "ec"
+  key_bits    = 521
 
   key_usage = ["DigitalSignature"]
 

@@ -22,3 +22,8 @@ variable "ca_name" {
   description = "ID of the Google Private CA root certificate authority"
   type        = string
 }
+
+variable "auth_server_service_account" {
+  description = "Email of the auth server's service account, allowed to log in via GCP auth"
+  type        = string
+}

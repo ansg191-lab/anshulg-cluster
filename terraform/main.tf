@@ -8,6 +8,8 @@ module "vault_setup" {
   ca_location  = module.gcp.ca_location
   ca_pool_name = module.gcp.ca_pool_name
   ca_name      = module.gcp.ca_name
+
+  auth_server_service_account = module.auth.service_account.email
 }
 
 module "vault" {
@@ -87,4 +89,26 @@ resource "google_kms_crypto_key_iam_member" "vault_viewer" {
   crypto_key_id = google_kms_crypto_key.crypto_key.id
   role          = "roles/cloudkms.viewer"
   member        = module.vault.service_account.member
+}
+
+# Permissions Vault's GCP auth backend needs to verify logins
+# https://developer.hashicorp.com/vault/docs/auth/gcp#required-gcp-permissions
+resource "google_project_iam_custom_role" "vault_gcp_auth" {
+  role_id     = "vaultGcpAuth"
+  title       = "Vault GCP Auth"
+  description = "Lets Vault verify service accounts and GCE instances for GCP auth"
+  permissions = [
+    # iam-type roles
+    "iam.serviceAccounts.get",
+    "iam.serviceAccountKeys.get",
+    # gce-type roles
+    "compute.instances.get",
+    "compute.instanceGroups.list",
+  ]
+}
+
+resource "google_project_iam_member" "vault_gcp_auth" {
+  project = google_project_iam_custom_role.vault_gcp_auth.project
+  role    = google_project_iam_custom_role.vault_gcp_auth.id
+  member  = module.vault.service_account.member
 }
