@@ -126,6 +126,12 @@ data "vault_policy_document" "auth_server" {
     capabilities = ["create", "update"]
     description  = "Sign CSRs for the auth server"
   }
+
+  rule {
+    path = "${vault_mount.kv_v2.path}/+/astro-key"
+    capabilities = ["read"]
+    description = "Read astro key"
+  }
 }
 
 resource "vault_policy" "auth_server" {
