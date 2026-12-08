@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: cyber-chef
-          image: mpepping/cyberchef:v11.2.0@sha256:40de0167deab2637706ded13626c30739bc7ae526bfecaf42841e0e1293d7179
+          image: mpepping/cyberchef:v11.7.0@sha256:a72b062daf98d4a3ccdd2fb7c02c6272f954812dfc9f2be3ee2f34fb3b9bb3d1
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
