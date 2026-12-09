@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: mariadb
-          image: lscr.io/linuxserver/mariadb:11.8.8@sha256:ba1b875720113e3fd1dbc2c5a52b7efa0b32cbf722e99003643c91e2cb99ec53
+          image: lscr.io/linuxserver/mariadb:11.8.10@sha256:08fcb764d2d2dd85d72d6a0d7f6e9dea6587333350f7e9b6234d20de99a4a105
           imagePullPolicy: IfNotPresent
           env:
             - name: PUID
