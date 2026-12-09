@@ -28,7 +28,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: unbound
-          image: madnuttah/unbound:1.26.1-0@sha256:112a6cb171515457bd37ad43cd033044401f383d720e9c525d2982c9e16af5f3
+          image: madnuttah/unbound:1.26.3-0@sha256:27e9eb7abeb377fd76b9175e6b14bf9b5f62addb0fbba6c91b29f0f8b5307319
           imagePullPolicy: IfNotPresent
           env:
             # Skip the entrypoint's chown / setperms pass - would fail under
