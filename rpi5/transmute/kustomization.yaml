@@ -20,7 +20,7 @@ labels:
 images:
   - name: busybox
     newName: ghcr.io/transmute-app/transmute
-    newTag: 2.0.0@sha256:51a32b28e0cb84cde624ca41570f069d91ee7e83fac5c9d0b970e7a583b3abde
+    newTag: 2.3.0@sha256:e3918ef99096f8383650c041fab97250cdbdb871e6940c6544dfd08c4ee5d799
 
 configMapGenerator:
   - name: domain-config
