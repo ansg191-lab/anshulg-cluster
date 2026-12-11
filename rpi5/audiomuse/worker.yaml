@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: audiomuse
-          image: ghcr.io/neptunehub/audiomuse-ai:2.2.0@sha256:ec1824ae02198756ce4bd84c1cc67f1eec074084d81d73f8fb4bd831449e3de1
+          image: ghcr.io/neptunehub/audiomuse-ai:3.8.1@sha256:73f00c8dab651f6246fb13179d703d36184bb7ca9e404ec29da4b9417644f4f5
           imagePullPolicy: IfNotPresent
           env:
             - name: SERVICE_TYPE
