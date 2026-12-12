@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: scrutiny
-          image: ghcr.io/starosdev/scrutiny:1.80.5-web@sha256:917fe0ce6ad0d7e0b454476c0e14743f53c4ec064f2aab25bdf420316959d458
+          image: ghcr.io/starosdev/scrutiny:1.80.7-web@sha256:71ba8d8231240a46176a79771f2b8645e5dc9d8316fc197e17fd37649fbe54ec
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
