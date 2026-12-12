@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: proxy
-          image: ghcr.io/sarperavci/cloudflarebypassforscraping:latest@sha256:ce718bfcef8b3f3952d2584459813de1c1eec2d4a0a2b44266195a7b83aafa0f
+          image: ghcr.io/sarperavci/cloudflarebypassforscraping:latest@sha256:033d92a7fbb2cbbadb43c0db78294f4979f1a48572e8302c011cc52a78842aa0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
