@@ -21,7 +21,7 @@ spec:
       containers:
         - name: sonarr
           # image: lscr.io/linuxserver/sonarr:4.0.20@sha256:dffc730adcb8b4f4342792fbb27fcad9c62fb8660523f2aeb082416980d7fe0c
-          image: lscr.io/linuxserver/sonarr:5.0.0-develop@sha256:88aa15dff00a9161eb2900d0158b35dea2649e0c89995716af3259bed5a0d2e9
+          image: lscr.io/linuxserver/sonarr:5.0.0-develop@sha256:c403ae68db3c07e3f2c7f6cb3c520e587c2b77a4c09a7b7263eb4f43e4b4b33a
           imagePullPolicy: IfNotPresent
           env:
             - name: PUID
