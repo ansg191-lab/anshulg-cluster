@@ -10,7 +10,7 @@ spec:
         spec:
           initContainers:
             - name: paperless-backup
-              image: ghcr.io/community-tooling/oci-images/paperless-export:1.4.10@sha256:d4c62acc8fd482ce316e2504499813431e393c11479855b8dbbfff86b0f5c7bb
+              image: ghcr.io/community-tooling/oci-images/paperless-export:2.5.3@sha256:8b85eee0dc96a7d06bed5193804abbbe4d94f9a3405265efe056a0198351680a
               imagePullPolicy: IfNotPresent
               env:
                 - name: PAPERLESS_DBHOST
