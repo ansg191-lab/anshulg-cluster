@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: rpi5
-          image: ghcr.io/starosdev/scrutiny:1.80.7-collector@sha256:66b1cfdc06f62152d2f355b2daf90aa274d984d1e8e8ab79192480ba8dea310a
+          image: ghcr.io/starosdev/scrutiny:1.80.8-collector@sha256:e690f2109d5f806da1b30c5c0f9cea99b4a0110b05eecf1fa06ddf6c85de94a0
           imagePullPolicy: IfNotPresent
           securityContext:
             privileged: true
