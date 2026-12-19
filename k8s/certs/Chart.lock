@@ -1,9 +1,9 @@
 dependencies:
 - name: cert-manager
   repository: https://charts.jetstack.io
-  version: v1.21.1
+  version: v1.22.0
 - name: cert-manager-google-cas-issuer
   repository: https://charts.jetstack.io
   version: v0.11.0
-digest: sha256:e70b3d4342d49aefa65237f285507f96b959030af597ac775e7fa5a31455d3a3
-generated: "2026-08-12T03:34:23.416038122Z"
+digest: sha256:2a59128aa24427d286fe14cb780519a31b6c502899041770cd6b1892d9ccf203
+generated: "2026-12-19T10:04:43.886469677Z"
