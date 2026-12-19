@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: calibre
-          image: linuxserver/calibre:9.19.0@sha256:074faf69f7ae1d54025249e4f2234d9c81d249e2adedcd77537de5ee361515e5
+          image: linuxserver/calibre:9.21.0@sha256:dc3f07af6c3e015b8e7a81355aa03de6c9041cd0d35548d123d454a8f9ac9d7a
           imagePullPolicy: IfNotPresent
           env:
             - name: PUID
