@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: speedtest
-          image: ghcr.io/librespeed/speedtest:latest-alpine@sha256:92cc5a11fc58970c2a9a9b328edbbf636e8bb8165356c684d44eeb584ce951b1
+          image: ghcr.io/librespeed/speedtest:latest-alpine@sha256:91d78f76dbbbe73fa6c37e74030eff2a770b860600b99f16c96c43fcf1c149f2
           imagePullPolicy: Always
           ports:
             - containerPort: 8080

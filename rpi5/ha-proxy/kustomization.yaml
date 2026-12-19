@@ -21,7 +21,7 @@ labels:
 images:
   - name: busybox
     newName: dhi.io/nginx
-    newTag: 1.31-debian13-dev@sha256:d11d81547cac208324030453e3e107cd535d83999a0e42811df3e92d8b7acf7a
+    newTag: 1.31-debian13-dev@sha256:e9cae3c3d1b866979245b499f67325a832aeedbf872c5e133bf8663de342736f
 
 configMapGenerator:
   - name: domain-config

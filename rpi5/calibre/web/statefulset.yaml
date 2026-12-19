@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: calibre-web
-          image: crocodilestick/calibre-web-automated:dev@sha256:599b99bbae1a297fa8169734cf9267dc97c330f5c9abd21ebdaab32869c9a42c
+          image: crocodilestick/calibre-web-automated:dev@sha256:d39ca7ee93813a6a867a75e0af1cce0670ca3e79724c10fa5429a135b78d7e7f
           imagePullPolicy: IfNotPresent
           env:
             - name: PUID
