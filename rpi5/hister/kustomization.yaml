@@ -19,7 +19,7 @@ labels:
 images:
   - name: busybox
     newName: ghcr.io/asciimoo/hister
-    newTag: v0.15.0-debug@sha256:6ce4b659680ee5ad1220053d553432c1377a79ddaa06a4f8a3595ec7372f19ef
+    newTag: v0.23.0-debug@sha256:c4a0a0d6a2f14ae71daa326d5579efb94df88b8fe43d8fdd82de87360bdd1df1
 
 configMapGenerator:
   - name: domain-config
