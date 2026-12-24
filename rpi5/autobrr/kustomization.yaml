@@ -19,7 +19,7 @@ labels:
 images:
   - name: busybox
     newName: ghcr.io/autobrr/autobrr
-    newTag: v1.90.0@sha256:72bb5fe5e8c73f85660f92502d9015b21b07156495f039b55864633b9f8b7a89
+    newTag: v1.94.0@sha256:f2349a4f6065a77123495195e1b6f4055817488f846b0515a749c5d2d5ead0a4
 
 configMapGenerator:
   - name: domain-config
