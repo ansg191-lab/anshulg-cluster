@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: odroid-h4
-          image: ghcr.io/starosdev/scrutiny:1.80.8-collector@sha256:e690f2109d5f806da1b30c5c0f9cea99b4a0110b05eecf1fa06ddf6c85de94a0
+          image: ghcr.io/starosdev/scrutiny:1.82.0-collector@sha256:b3cd3e527c225b692ac62c4ab578d72ff3d5ab20c3e187619bda542e37b7a172
           imagePullPolicy: IfNotPresent
           securityContext:
             privileged: true
