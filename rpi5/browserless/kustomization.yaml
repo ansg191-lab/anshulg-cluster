@@ -18,7 +18,7 @@ labels:
 images:
   - name: busybox
     newName: ghcr.io/browserless/chromium
-    newTag: latest@sha256:84595421e55997bc3f89cceb3ea1e3d6fb1e75b78dd5cc8be4bf5b2402e0fda2
+    newTag: latest@sha256:0ffc4058f63d11263408ecae3909443c5716de979511dc40092c5aa78ce7e2cf
 
 configMapGenerator:
   - name: domain-config
