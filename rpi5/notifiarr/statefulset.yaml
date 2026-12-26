@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: notifiarr
-          image: golift/notifiarr:v0.9.7@sha256:2b0a8784d8a43177cbc5a19110e7eb066d9321572c3352eda79c0a89898c7735
+          image: golift/notifiarr:v0.11.0@sha256:bcf321334dd59581d8343b5423ae7b5006fe2f2dee41f7d272652313767c8fca
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5454
